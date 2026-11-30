@@ -47,3 +47,9 @@ freshness, then how true the jab is to the language people actually write.
 
 The chosen line won because its laugh is the biggest, its language is
 unmistakable, its twist is fresh, and its punch sits in the last few words.
+
+## Local check
+
+`OUTPUT_DIR=/tmp/language-roast-test node main.js` writes `entry.txt` as
+93 bytes / 93 characters, one line, no trailing newline, non-whitespace —
+inside the gate's 1–160 characters, so the entry is valid.

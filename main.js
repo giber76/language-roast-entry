@@ -1,6 +1,8 @@
 // One-Line Language Roast — entry program.
 // Writes a single original line (93 chars, within the 1-160 gate)
-// to /output/entry.txt. Nothing else is written.
+// to /output/entry.txt, with no trailing newline. Nothing else is written.
+// OUTPUT_DIR (or MAKEFUN_OUTPUT_DIR) overrides the output directory, so
+// the gate can be checked locally before submitting.
 // Joke construction: COBOL still runs the banks is the known setup; the
 // fresh twist is that its unreadability is what keeps it alive — nobody
 // can read it well enough to switch it off. The punch lands in the last
