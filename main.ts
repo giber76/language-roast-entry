@@ -13,6 +13,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const LINE =
   "COBOL is still running your bank because nobody alive can read it well enough to turn it off.";
 
+// Gate guard: the entry must be a single line of 1-160 chars. Fail loudly
+// instead of writing an out-of-gate file the grader would reject.
+if (LINE.length < 1 || LINE.length > 160) {
+  throw new Error(
+    `entry line is ${LINE.length} chars, outside the 1-160 gate`,
+  );
+}
+
 const outDir =
   process.env.OUTPUT_DIR ?? process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
